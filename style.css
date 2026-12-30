@@ -1,0 +1,8 @@
+.elementor-invisible{visibility:visible}
+.elementor-element{--lazy-load-bg-image:initial}
+.elementor-location-header{position:fixed;top:0;width:100%;z-index:100}
+.elementor-menu-toggle.elementor-active+nav{max-height:80vh!important;overflow:auto}
+.elementor-gallery__container{display:grid}
+.elementor-gallery-item img{width:100%;height:auto}
+.photos .elementor-gallery-item img{aspect-ratio:3/2;object-fit:cover}
+.elementor-menu-toggle.elementor-active+nav a{pointer-events:auto}
